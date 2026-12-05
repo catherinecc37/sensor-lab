@@ -20,14 +20,9 @@ Sensors: IMU (accelerometer + gyroscope), ambient light (photodiode), vibration 
 
 ```
 index.html   the whole app: page, styles, animations and sound
-LICENSE      MIT license
 CITATION.cff how to cite this software
 ```
 
 ## Cite
 
 GitHub shows a "Cite this repository" button on the right of this page. It reads `CITATION.cff`.
-
-## License
-
-MIT, see `LICENSE`.
