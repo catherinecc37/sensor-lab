@@ -1,4 +1,4 @@
-# Sensor Lab
+# Yarn_design_editor_UI
 
 An interactive page that shows and plays how physical signals become digital data. Seven sensors each have their own animation and sound. For each one you change the input parameters and follow the signal chain: physical quantity, analog voltage, then ADC code (12-bit).
 
